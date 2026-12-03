@@ -1,8 +1,9 @@
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7/+esm";
 import {app, data} from "./common-1.1.js";
 
-// Global temperatures 1880 to 2025 (Source: https://data.giss.nasa.gov/gistemp/)
-const file = "../../data/GLB.Ts.1880.2025.csv";
+// Global temperatures 1880 to 2026 (Source: https://data.giss.nasa.gov/gistemp/)
+// const file = "../../data/GLB.Ts.1880.2026.csv";
+const file = "../../data/ERA5_Base_1951-1980.csv";
 
 // Load, parse and prepare the data
 export async function load() {

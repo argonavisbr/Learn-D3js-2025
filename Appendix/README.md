@@ -20,4 +20,6 @@ __`Modules/`__
 
 A list of D3.js modules, describing their purpose, usage, and which chapters in the book use them.
 
+__`Dashboard/`__
 
+A simple dashboard example that combines multiple D3.js visualizations into a single interface, that animate together and allow for some human interaction. The dashboard uses examples explored in the chapters about line charts and animations (Global warming charts).

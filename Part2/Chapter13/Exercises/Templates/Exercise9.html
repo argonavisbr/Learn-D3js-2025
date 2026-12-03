@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Global temperatures 1880 to 2023 - spiral</title>
+    <title>Global temperatures 1880/1940 to 2026 - spiral</title>
     <style>
         path.months {
             stroke-width: 1px;
@@ -57,9 +57,11 @@
     // lines will be drawn one by one and the year label will change as each line is drawn.
     // See comments in the code below for instructions.
 
-
+    // Choose a file - they have the same structure
     // Global temperatures 1880 to 2025 (Source: https://data.giss.nasa.gov/gistemp/)
     const file = "../../data/GLB.Ts.1880.2025.csv";
+    // Global temperatures 1940 to 2026 using GISS 1951-1980 baseline (Source: https://ourworldindata.org/grapher/global-temperature-anomalies-by-month)
+    // const file = "../../data/ERA5_Base_1951-1980.csv";
 
     // Load, parse and prepare the data
     const csv = await d3.csv(file, d3.autoType)

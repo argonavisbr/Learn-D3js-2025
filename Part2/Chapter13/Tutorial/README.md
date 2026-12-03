@@ -58,7 +58,7 @@ This tutorial is divided into the following steps:
 - [Step 10: Pausing the animation](#step-10-pausing-the-animation)
 - [Exercise: Classifying bars by continent](#exercise-classifying-bars-by-continent)
 
-Each completed step is a subfolder in the `StepByStep/` folder. Each step modifies some script files, and may make small changes in the `index.html` and `main.css` files. Modified files in each step are numbered with a version suffix (e.g., `main-1.1,js`, `main-1.2.js`, etc.). As in previous tutorials, you can start with the first module and code along or run the code provided for each step.
+Each completed step is a subfolder in the `StepByStep/` folder. Each step modifies some script files, and may make small changes in the `index.html` and `multiline.css` files. Modified files in each step are numbered with a version suffix (e.g., `main-1.1,js`, `main-1.2.js`, etc.). As in previous tutorials, you can start with the first module and code along or run the code provided for each step.
 
 ## Step 1: Planning and initial setup
 
@@ -822,7 +822,7 @@ app.axis = d3.axisTop().scale(app.scale.x)
              .tickFormat(d => app.fmt(d).replace("G", 'B'));
 ```
 
-A few styles are applied to the tick lines so that they won’t interfere with the chart (`main.css`). Semitransparent white lines will contrast with the light gray background of the chart:
+A few styles are applied to the tick lines so that they won’t interfere with the chart (`multiline.css`). Semitransparent white lines will contrast with the light gray background of the chart:
 
 ```css
 .tick line {				/* dashed, white, semitransparent tick lines */

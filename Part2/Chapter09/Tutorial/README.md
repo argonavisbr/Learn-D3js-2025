@@ -165,7 +165,7 @@ Back to `index.html`, create a `<div>` to accommodate the `<svg>` element. This 
 </html>
 ```
 
-For now, add just one rule to `main.css`, placing a border around the SVG viewport:
+For now, add just one rule to `multiline.css`, placing a border around the SVG viewport:
 
 ```css
 svg { border: solid 1px; }

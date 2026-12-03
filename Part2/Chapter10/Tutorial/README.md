@@ -471,7 +471,7 @@ d3.selectAll(".dot")
   .attr("r", d => app.scale.r(d.pop));
 ```
 
-In the `tooltips.js` module, add one more object to the `fields` array. The rest of the code will adapt automatically to fit the additional line of text:
+In the `simple-tooltips.js` module, add one more object to the `fields` array. The rest of the code will adapt automatically to fit the additional line of text:
 
 ```js
 const fields = [    
