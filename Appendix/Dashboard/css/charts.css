@@ -1,0 +1,21 @@
+body { background-color: #234; color: #ddd; font-family: sans-serif; margin: 0; }
+h1, p, text { font-family: sans-serif; }
+a:link, a:visited { color: #9ab; }
+svg { background-color: #234; }
+
+path.months { stroke-width: 1px; fill: none; opacity: .75; }
+path.months.latest { stroke-width: 3px; }
+path.months.drawing { stroke-width: 4px; opacity: 1; }
+path.months.faded { opacity: .25; }
+path.months.selected { stroke-width: 4px; opacity: 1; }
+
+path.line.full { fill: none; stroke: #e55; stroke-width: 1.5px; }
+path.line.marker { fill: none; stroke-width: 4px; pointer-events: none; }
+
+.chart { pointer-events: none; }
+svg .chart text, svg .label { fill: #abc; }
+.cartesian .domain, .cartesian .tick line { stroke: #567; }
+.cartesian .zero-axis line { stroke: #d66; }
+.radial .domain, .radial circle, .radial .grid { stroke: #567; }
+.radial text { fill: #abc; }
+.radial .grid.zero { stroke: #d66; }

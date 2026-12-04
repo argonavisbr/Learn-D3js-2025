@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Global temperatures dashboard</title>
+    <link rel="stylesheet" href="css/charts.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+<h1>Global temperature anomalies, <span class="first-year"></span> to <span class="last-year"></span></h1>
+<div class="dashboard">
+    <section class="panel"><h2>Monthly anomalies, whole period</h2><div class="chart-area" id="single"></div></section>
+    <section class="panel"><h2>One line per year, by month</h2><div class="chart-area" id="multi"></div></section>
+    <section class="panel"><h2>Spiral: one loop per year</h2><div class="chart-area" id="spiral"></div></section>
+    <section class="panel text-panel">
+        <div id="year" class="year-display">&nbsp;</div>
+        <h2>About this dashboard</h2>
+        <p>The three charts show the same data: monthly global temperature anomalies (in ˚C) relative to the
+           1951–1980 average, from <span class="first-year"></span> to <span class="last-year"></span>.</p>
+        <p><b>Whole period:</b> all months in a single time series. <b>By month:</b> each year is a line over
+           Jan–Dec. <b>Spiral:</b> each year is a closed loop around the clock; warmer years
+           (red) are further from the center than cooler ones (blue).</p>
+        <p>Press the button to animate year by year; all three charts advance together. After the
+           animation, hover over a year's line to highlight it everywhere.</p>
+        <p>The charts were coded using D3.js.</p>
+        <p><button id="start">Start animation</button>
+           <label class="speed">Speed
+               <input type="range" id="speed" min="0.5" max="10" step="0.5" value="2">
+               <span id="speed-label">2 years/s</span></label></p>
+        <p><small>Data from ERA5 (Copernicus) using 1951-1980 baseline. Source:
+           <a href="https://ourworldindata.org/grapher/global-temperature-anomalies-by-month">Our World in Data</a></small></p>
+    </section>
+</div>
+<script type="module" src="./dashboard.js"></script>
+</body>
+</html>
